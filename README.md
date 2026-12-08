@@ -1,53 +1,48 @@
+<p align="center">
+  <img src="./assets/header.svg" alt="Ícaro Nogueira, dev autodidata: Python, IA e automação" width="100%">
+</p>
 
-# Ícaro Nogueira
+### Sobre
 
-**Web Developer · Autodidata · Vibecoder**
+Sou dev autodidata, tenho 18 anos e moro na França.
+Comecei pelo desenvolvimento web (React, Next.js, Supabase) e estudei **Java e orientação a objetos** a fundo (herança, polimorfismo, interfaces, collections).
+Agora meu foco é **Python + IA**: ferramentas que automatizam tarefas repetitivas de verdade.
+Aprendo construindo e deixo tudo aqui, em público.
 
-> Construindo, aprendendo e transformando ideias em código.
+> *J'apprends en construisant, un petit projet par semaine.*
 
----
+### Construindo agora
 
-### Projetos em destaque
-
-| Projeto | O que é | Tecnologias | Links |
-|---|---|---|---|
-| **Organization Day** | Planejador semanal de tarefas, instalável no celular (PWA), com **notificações push** 10 minutos antes de cada tarefa, enviadas pelo servidor. | React, TypeScript, Supabase (Postgres, Auth, Edge Functions, pg_cron), Web Push | [Demo](https://organization-day.vercel.app) · [Código](https://github.com/IcaroNogueiraDev/organization-day) |
-| **Org Finance** | App para organizar as finanças: receitas, despesas, orçamentos e metas, com assistente de IA (em desenvolvimento). | Next.js, TypeScript, Supabase, Tailwind | [Demo](https://organization-finance-nine.vercel.app) · [Código](https://github.com/IcaroNogueiraDev/organization-finance) |
-
----
+- 🐍 **Roadmap Python + IA (8 semanas):** um mini-projeto por semana, de scripts de arquivos a transcrição com Whisper e LLM por API
+- 🛠️ **Primeiro projeto:** organizador automático de pastas em Python (semana 1)
+- 🎯 **Meta:** uma ferramenta completa de automação, documentada e testada, até fevereiro de 2027
 
 ### Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,nodejs,postgres,mysql,supabase,vercel,git,github" />
-</p>
-
----
-
-### Atualmente
-
-🔭 Construindo projetos web de ponta a ponta (front-end, banco e automações no servidor)
-📚 Aprofundando Full Stack: autenticação, Postgres com RLS, PWA e Web Push
-⚡ Aprendendo na prática, um projeto de cada vez.
-
----
-
-### Contatos
+**Foco atual**
 
 <p>
-  <a href="mailto:nogueiradev@hotmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="40" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/ic.nogueira_">
-    <img src="https://skillicons.dev/icons?i=instagram" width="40" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,bash&theme=dark" alt="Python, Bash">
 </p>
+
+**Java e POO**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,idea&theme=dark" alt="Java, IntelliJ IDEA">
+</p>
+
+**Base web**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,supabase,postgres,vercel,git&theme=dark" alt="TypeScript, React, Next.js, Tailwind, Supabase, Postgres, Vercel, Git">
+</p>
+
+### Contato
+
+<a href="mailto:nogueiradev@hotmail.com">
+  <img src="https://img.shields.io/badge/E--mail-1f6feb?style=for-the-badge" alt="E-mail">
+</a>
 
 ---
 
-<div align="center">
-
-**Code · Build · Learn · Repeat**
-
-</div>
+<p align="center"><sub>Learn · Build · Automate</sub></p>
